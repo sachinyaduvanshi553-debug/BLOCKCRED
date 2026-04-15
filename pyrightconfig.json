@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": "ai-service/venv",
+  "extraPaths": [
+    "./ai-service"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    "ai-service/venv"
+  ]
+}

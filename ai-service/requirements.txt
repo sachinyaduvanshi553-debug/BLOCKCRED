@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+spacy
+easyocr
+pillow
+numpy
+python-multipart
+opencv-python-headless
+python-dotenv
